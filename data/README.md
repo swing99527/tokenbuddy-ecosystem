@@ -2,7 +2,7 @@
 
 Machine-readable public snapshots exported directly from [`https://tokenbuddy.site/api/pricing`](https://tokenbuddy.site/api/pricing) and [`https://tokenbuddy.site/api/benchmarks?period=7d`](https://tokenbuddy.site/api/benchmarks?period=7d).
 
-- **Last updated (UTC)**: `2026-12-20T16:25:37Z`
+- **Last updated (UTC)**: `2026-12-20T16:40:22Z`
 - **Canonical public models**: `60`
 - **7-day benchmarked models**: `74`
 - **Top-up surcharge**: `0%` (vs `5.5%` on OpenRouter)
