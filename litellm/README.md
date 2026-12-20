@@ -29,3 +29,5 @@ print(resp.choices[0].message.content)
 ```bash
 litellm --config ecosystem/litellm/config.yaml --port 4000
 ```
+
+See also: https://tokenbuddy.site/integrations/litellm and https://tokenbuddy.site/compare/litellm

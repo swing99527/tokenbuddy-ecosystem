@@ -32,6 +32,6 @@ This directory contains ready-to-submit registry manifests and exact commands fo
 - **Smithery**: Register remote Streamable HTTP server using `mcp-registry/smithery.yaml`.
 - **`awesome-mcp-servers` PR line**:
   ```markdown
-  - [TokenBuddy](https://tokenbuddy.site/docs?article=agent-mcp) - Scoped AI gateway FinOps, live model pricing, balance alerts, CSV cost exports, and white-label reseller operations over OAuth Streamable HTTP MCP (`https://tokenbuddy.site/api/agent/v1/mcp`).
+  - [TokenBuddy](https://tokenbuddy.site/docs/agent-mcp) - Scoped AI gateway FinOps, live model pricing, balance alerts, CSV cost exports, and white-label reseller operations over OAuth Streamable HTTP MCP (`https://tokenbuddy.site/api/agent/v1/mcp`).
   ```
 - **Agent Skill (`skills.sh` / Cursor Directory)**: Point directly to `skills/tokenbuddy-agent/SKILL.md` in `https://github.com/swing99527/tokenbuddy-ecosystem`.

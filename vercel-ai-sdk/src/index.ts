@@ -1,15 +1,17 @@
 export const DEFAULT_TOKENBUDDY_BASE_URL = 'https://tokenbuddy.site/v1'
 
 export type TokenBuddyChatModelId =
-  | 'claude-sonnet-4-5'
-  | 'claude-opus-4-5'
-  | 'gpt-5'
-  | 'gpt-5-mini'
-  | 'gpt-4.1'
+  | 'claude-sonnet-5-5'
+  | 'claude-opus-5-5'
+  | 'claude-haiku-5-5'
+  | 'gpt-6.2-sol'
+  | 'gpt-6.3-astra'
+  | 'deepseek-v4.1-flash'
+  | 'qwen4-max'
+  | 'glm-5.4'
+  | 'kimi-k3.1-pro'
   | 'gemini-2.5-pro'
   | 'gemini-2.5-flash'
-  | 'deepseek-v3'
-  | 'deepseek-r1'
   | (string & {})
 
 export interface TokenBuddyProviderSettings {
@@ -110,7 +112,7 @@ export function resolveTokenBuddyConfig(
  * })
  *
  * const { text } = await generateText({
- *   model: tokenbuddy('claude-sonnet-4-5'),
+ *   model: tokenbuddy('claude-sonnet-5-5'),
  *   prompt: 'Summarize our Q3 cloud spend.',
  * })
  * ```
