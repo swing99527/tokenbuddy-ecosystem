@@ -1,9 +1,23 @@
 {
   "source": "https://tokenbuddy.site/api/benchmarks?period=7d",
-  "updated_at": "2026-12-20T16:40:22Z",
+  "updated_at": "2026-12-21T09:23:17Z",
   "period": "7d",
-  "model_count": 74,
+  "model_count": 75,
   "models": [
+    {
+      "model_name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "billing_mode": "tiered_expr",
+      "quota_type": 0,
+      "model_ratio": 37.5,
+      "completion_ratio": 2,
+      "sample_count": 2932,
+      "success_rate_pct": 100,
+      "avg_latency_sec": 12.86,
+      "latency_measured": true,
+      "streaming_ratio_pct": 94.6,
+      "live_telemetry": true
+    },
     {
       "model_name": "claude-haiku-5-5-ccmax",
       "vendor": "Multi-Provider",
@@ -58,20 +72,6 @@
       "avg_latency_sec": 2.46,
       "latency_measured": true,
       "streaming_ratio_pct": 89.6,
-      "live_telemetry": true
-    },
-    {
-      "model_name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "billing_mode": "tiered_expr",
-      "quota_type": 0,
-      "model_ratio": 37.5,
-      "completion_ratio": 2,
-      "sample_count": 267,
-      "success_rate_pct": 100,
-      "avg_latency_sec": 12.68,
-      "latency_measured": true,
-      "streaming_ratio_pct": 56.9,
       "live_telemetry": true
     },
     {
@@ -187,6 +187,34 @@
       "live_telemetry": true
     },
     {
+      "model_name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "billing_mode": "tiered_expr",
+      "quota_type": 0,
+      "model_ratio": 37.5,
+      "completion_ratio": 2,
+      "sample_count": 98,
+      "success_rate_pct": 100,
+      "avg_latency_sec": 12.02,
+      "latency_measured": true,
+      "streaming_ratio_pct": 53.1,
+      "live_telemetry": true
+    },
+    {
+      "model_name": "gpt-6.3-astra",
+      "vendor": "Multi-Provider",
+      "billing_mode": "tiered_expr",
+      "quota_type": 0,
+      "model_ratio": 37.5,
+      "completion_ratio": 2,
+      "sample_count": 87,
+      "success_rate_pct": 100,
+      "avg_latency_sec": 12.43,
+      "latency_measured": true,
+      "streaming_ratio_pct": 49.4,
+      "live_telemetry": true
+    },
+    {
       "model_name": "glm-5.3",
       "vendor": "Zhipu AI",
       "billing_mode": "tiered_expr",
@@ -201,15 +229,29 @@
       "live_telemetry": true
     },
     {
+      "model_name": "claude-opus-4-6-ccmax",
+      "vendor": "Multi-Provider",
+      "billing_mode": "tiered_expr",
+      "quota_type": 0,
+      "model_ratio": 37.5,
+      "completion_ratio": 5,
+      "sample_count": 61,
+      "success_rate_pct": 100,
+      "avg_latency_sec": 2.2,
+      "latency_measured": true,
+      "streaming_ratio_pct": 8.2,
+      "live_telemetry": true
+    },
+    {
       "model_name": "gpt-image-2.5-sunburst-c",
       "vendor": "OpenAI",
       "billing_mode": "tiered_expr",
       "quota_type": 0,
       "model_ratio": 37.5,
       "completion_ratio": 2,
-      "sample_count": 42,
+      "sample_count": 33,
       "success_rate_pct": 100,
-      "avg_latency_sec": 24.26,
+      "avg_latency_sec": 24.27,
       "latency_measured": true,
       "streaming_ratio_pct": 0,
       "live_telemetry": true
@@ -268,20 +310,6 @@
       "avg_latency_sec": 6.38,
       "latency_measured": true,
       "streaming_ratio_pct": 11.5,
-      "live_telemetry": true
-    },
-    {
-      "model_name": "gpt-6.1-sol",
-      "vendor": "OpenAI",
-      "billing_mode": "tiered_expr",
-      "quota_type": 0,
-      "model_ratio": 37.5,
-      "completion_ratio": 2,
-      "sample_count": 14,
-      "success_rate_pct": 100,
-      "avg_latency_sec": 5.57,
-      "latency_measured": true,
-      "streaming_ratio_pct": 78.6,
       "live_telemetry": true
     },
     {
@@ -383,20 +411,6 @@
       "live_telemetry": true
     },
     {
-      "model_name": "claude-opus-4-6-ccmax",
-      "vendor": "Multi-Provider",
-      "billing_mode": "tiered_expr",
-      "quota_type": 0,
-      "model_ratio": 37.5,
-      "completion_ratio": 5,
-      "sample_count": 2,
-      "success_rate_pct": 100,
-      "avg_latency_sec": 3,
-      "latency_measured": true,
-      "streaming_ratio_pct": 0,
-      "live_telemetry": true
-    },
-    {
       "model_name": "claude-opus-4-7-ccmax",
       "vendor": "Multi-Provider",
       "billing_mode": "tiered_expr",
@@ -490,6 +504,20 @@
       "sample_count": 1,
       "success_rate_pct": 100,
       "avg_latency_sec": 2,
+      "latency_measured": true,
+      "streaming_ratio_pct": 0,
+      "live_telemetry": true
+    },
+    {
+      "model_name": "gpt-image-2.6-c",
+      "vendor": "Multi-Provider",
+      "billing_mode": "tiered_expr",
+      "quota_type": 0,
+      "model_ratio": 37.5,
+      "completion_ratio": 2,
+      "sample_count": 1,
+      "success_rate_pct": 100,
+      "avg_latency_sec": 21,
       "latency_measured": true,
       "streaming_ratio_pct": 0,
       "live_telemetry": true
@@ -873,21 +901,7 @@
       "live_telemetry": false
     },
     {
-      "model_name": "gpt-6.3-astra",
-      "vendor": "Multi-Provider",
-      "billing_mode": "ratio",
-      "quota_type": 0,
-      "model_ratio": 37.5,
-      "completion_ratio": 2,
-      "sample_count": 0,
-      "success_rate_pct": 0,
-      "avg_latency_sec": 0,
-      "latency_measured": false,
-      "streaming_ratio_pct": 0,
-      "live_telemetry": false
-    },
-    {
-      "model_name": "gpt-image-2.6-c",
+      "model_name": "gpt-6.2-astra",
       "vendor": "Multi-Provider",
       "billing_mode": "tiered_expr",
       "quota_type": 0,

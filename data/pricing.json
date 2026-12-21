@@ -1,8 +1,8 @@
 {
   "source": "https://tokenbuddy.site/api/pricing",
-  "updated_at": "2026-12-20T16:40:22Z",
+  "updated_at": "2026-12-21T09:23:17Z",
   "topup_surcharge_percent": 0,
-  "model_count": 60,
+  "model_count": 61,
   "models": [
     {
       "model_id": "MiniMax-H3",
@@ -391,6 +391,17 @@
         "openai-response"
       ],
       "url": "https://tokenbuddy.site/pricing/gpt-6.1-sol"
+    },
+    {
+      "model_id": "gpt-6.2-astra",
+      "billing_mode": "per_1m_tokens",
+      "input_usd_per_1m": 75.0,
+      "output_usd_per_1m": 150.0,
+      "per_request_usd": null,
+      "endpoints": [
+        "openai"
+      ],
+      "url": "https://tokenbuddy.site/pricing/gpt-6.2-astra"
     },
     {
       "model_id": "gpt-6.2-sol",

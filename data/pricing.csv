@@ -32,6 +32,7 @@ gpt-5.6-sol,per_1m_tokens,75.0,450.0,,openai|openai-response,https://tokenbuddy.
 gpt-6-astra,per_1m_tokens,75.0,150.0,,openai|openai-response,https://tokenbuddy.site/pricing/gpt-6-astra
 gpt-6-sol,per_1m_tokens,75.0,150.0,,openai|openai-response,https://tokenbuddy.site/pricing/gpt-6-sol
 gpt-6.1-sol,per_1m_tokens,75.0,150.0,,openai|openai-response,https://tokenbuddy.site/pricing/gpt-6.1-sol
+gpt-6.2-astra,per_1m_tokens,75.0,150.0,,openai,https://tokenbuddy.site/pricing/gpt-6.2-astra
 gpt-6.2-sol,per_1m_tokens,75.0,150.0,,openai,https://tokenbuddy.site/pricing/gpt-6.2-sol
 gpt-6.3-astra,per_1m_tokens,75.0,150.0,,openai,https://tokenbuddy.site/pricing/gpt-6.3-astra
 gpt-image-2.5-c,per_1m_tokens,75.0,150.0,,image-generation,https://tokenbuddy.site/pricing/gpt-image-2.5-c
